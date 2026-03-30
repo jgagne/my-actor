@@ -1,4 +1,4 @@
-## Scrape single-page in JavaScript template
+## Scrape alt text from a single page
 
 <!-- This is an Apify template readme -->
 
