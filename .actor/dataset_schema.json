@@ -1,0 +1,25 @@
+{
+    "actorSpecification": 1,
+    "title": "Alt Text Results",
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["src", "alt"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "src": {
+                        "label": "Image Source",
+                        "format": "text"
+                    },
+                    "alt": {
+                        "label": "Alt Text",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "title": "Alt Text Checker",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "url": {
+            "title": "URL",
+            "type": "string",
+            "description": "The URL of the page to check for image alt text.",
+            "editor": "textfield"
+        }
+    },
+    "required": ["url"]
+}
